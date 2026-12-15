@@ -13,7 +13,7 @@ Set used by Bluetooth LE Samples, NFC samples, and NUS shell transport sample.
 +--------------------------------+-----------+------------------------------------------------+--------------------------------+
 .. set1_end
 
-Set used by Bluetooth LE samples, Enhanced ShockBurst Transmitter/Receiver, and application (Serial LTE modem)
+Set used by Gazell samples and other Twister scenarios that still list nRF52 DK board targets on the NCS ``main`` branch (not NCS product Bluetooth LE samples).
 
 .. set2_start
 

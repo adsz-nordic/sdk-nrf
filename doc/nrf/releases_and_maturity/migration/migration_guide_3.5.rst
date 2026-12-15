@@ -20,7 +20,7 @@ nRF52 Series devices are no longer supported as product platforms on |NCS| main.
 If your application targets an nRF52 SoC, you have the following options:
 
 * Continue development and maintenance on the |NCS| v3.4.x LTS branch.
-* Migrate the product to a currently supported platform (for example nRF54L, nRF53, or nRF91 Series).
+* Migrate the product to a currently supported short-range platform (for example nRF54L or nRF53 Series), depending on product requirements.
 
 Board definitions for nRF52 hardware remain available in :ref:`zephyr:boards` for upstream Zephyr development.
 On ``main``, |NCS| integration for nRF52 product platforms is reduced: samples, applications, and CI no longer treat nRF52 boards as product targets.
