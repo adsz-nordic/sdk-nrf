@@ -23,10 +23,11 @@ If your application targets an nRF52 SoC, you have the following options:
 * Migrate the product to a currently supported short-range platform (for example nRF54L or nRF53 Series), depending on product requirements.
 
 Board definitions for nRF52 hardware remain available in :ref:`zephyr:boards` for upstream Zephyr development.
-On ``main``, |NCS| integration for nRF52 product platforms is reduced: samples, applications, and CI no longer treat nRF52 boards as product targets.
-Historical application guidance for nRF52 remains under :ref:`ug_nrf52_developing` until that documentation set is removed from ``main``.
+On ``main``, |NCS| integration for nRF52 product platforms is reduced. 
+Samples, applications, and CI no longer treat nRF52 boards as product targets.
+Historical application guidance for nRF52 Series remains under :ref:`ug_nrf52_developing` until that documentation set is removed from ``main``.
 
-When moving an nRF52-based design to a supported Series, use the corresponding FOTA documentation—for example :ref:`ug_nrf54l_developing_ble_fota` and :ref:`ug_nrf53_developing_ble_fota` for Bluetooth LE SMP FOTA, and :ref:`ug_nrf54l_developing_ble_fota_mcuboot_direct_xip_mode` for MCUboot direct XiP mode.
+When moving an nRF52-based design to a supported Series, use the corresponding FOTA documentation, for example, :ref:`ug_nrf54l_developing_ble_fota` and :ref:`ug_nrf53_developing_ble_fota` for Bluetooth LE SMP FOTA, and :ref:`ug_nrf54l_developing_ble_fota_mcuboot_direct_xip_mode` for MCUboot direct XiP mode.
 
 .. HOWTO
    Add changes in the following format:

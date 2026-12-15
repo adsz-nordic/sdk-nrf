@@ -154,11 +154,11 @@ Developing with nRF52 Series
 * Removed support for developing nRF52 Series products on the |NCS| ``main`` branch.
 
   nRF52 Series maintenance is provided on the |NCS| v3.4.x LTS branch.
-  The nRF52 application development guide is removed from the |NCS| ``main`` documentation.
+  The nRF52 application development guide and nRF52 references are removed from the |NCS| ``main`` documentation.
   See :ref:`migration_3_5_nrf52_ncs_main` for migration guidance.
 
   Board support for the nRF52 Series devices remains in upstream Zephyr.
-  A limited set of samples (for example Gazell and :ref:`ppi_trace`) still lists select nRF52 DK board targets.
+  A limited set of samples, for example, Gazell and :ref:`ppi_trace`, still lists select nRF52 DK board targets.
 
 Developing with Thingy:91 X
 ===========================
